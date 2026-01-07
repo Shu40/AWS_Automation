@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+div:hover {
+  transform: translateY(-3px);
+}

@@ -1,0 +1,194 @@
+/* FORCE GPU */
+
+* {
+    will-change: transform, box-shadow;
+}
+
+
+/* ================= FLOAT ALL CARDS ================= */
+
+div[style*="background"] {
+    animation: floatUltra 6s ease-in-out infinite !important;
+}
+
+@keyframes floatUltra {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* ================= NEON HOVER FORCE ================= */
+
+div[style*="background"]:hover {
+    transform: translateY(-10px) scale(1.03) !important;
+    box-shadow: 0 0 15px #00ff9c, 0 0 40px rgba(0, 255, 156, .6), 0 0 60px rgba(255, 42, 42, .4) !important;
+}
+
+
+/* ================= BUTTON CYBER PULSE ================= */
+
+button {
+    animation: cyberPulse 2s infinite !important;
+}
+
+@keyframes cyberPulse {
+    0% {
+        box-shadow: 0 0 5px #00ff9c;
+    }
+    50% {
+        box-shadow: 0 0 30px #00ff9c;
+    }
+    100% {
+        box-shadow: 0 0 5px #00ff9c;
+    }
+}
+
+button:hover {
+    transform: scale(1.15) !important;
+}
+
+
+/* ================= SVG GRAPH GLOW ================= */
+
+svg {
+    filter: drop-shadow(0 0 15px #00ff9c);
+    animation: glowPulse 3s infinite;
+}
+
+@keyframes glowPulse {
+    0% {
+        filter: drop-shadow(0 0 10px #00ff9c);
+    }
+    50% {
+        filter: drop-shadow(0 0 30px #00ff9c);
+    }
+    100% {
+        filter: drop-shadow(0 0 10px #00ff9c);
+    }
+}
+
+
+/* ================= LINE DRAW FORCE ================= */
+
+path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: drawForce 1.6s ease forwards !important;
+}
+
+@keyframes drawForce {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+
+/* ================= GRAPH DOT PULSE ================= */
+
+circle {
+    animation: dotPulse 1.4s infinite !important;
+}
+
+@keyframes dotPulse {
+    0% {
+        r: 4;
+        opacity: 1;
+    }
+    50% {
+        r: 7;
+        opacity: .6;
+    }
+    100% {
+        r: 4;
+        opacity: 1;
+    }
+}
+
+
+/* ================= TERMINAL GLITCH ================= */
+
+div[style*="monospace"] {
+    animation: glitchForce 1.2s infinite !important;
+}
+
+@keyframes glitchForce {
+    0% {
+        text-shadow: 2px 0 red;
+    }
+    50% {
+        text-shadow: -2px 0 cyan;
+    }
+    100% {
+        text-shadow: none;
+    }
+}
+
+
+/* ================= BAR GLOW ================= */
+
+div[style*="width"] {
+    animation: barGlowForce 1.5s infinite alternate !important;
+}
+
+@keyframes barGlowForce {
+    from {
+        filter: brightness(1);
+    }
+    to {
+        filter: brightness(1.7);
+    }
+}
+
+
+/* ================= RED ALERT SHAKE ================= */
+
+strong[style*="red"] {
+    animation: alertShake .4s infinite !important;
+}
+
+@keyframes alertShake {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-3px);
+    }
+    50% {
+        transform: translateX(3px);
+    }
+    75% {
+        transform: translateX(-3px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+/* ================= SCANLINES ================= */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    background: repeating-linear-gradient( to bottom, rgba(0, 255, 156, .04), rgba(0, 255, 156, .04) 1px, transparent 2px, transparent 4px);
+    animation: scanMove 6s linear infinite;
+}
+
+@keyframes scanMove {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 0 100%;
+    }
+}
